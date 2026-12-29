@@ -1,0 +1,200 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Portfolio</title>
+<meta name="claude:search" content="A dark black and white portfolio opening screen. The name flips in letter by letter, then a portrait gathers from particles behind a large Portfolio heading.">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,600;0,800;1,400&family=Bodoni+Moda:ital,opsz,wght@1,6..96,400;1,6..96,500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="community.css"></head><body class="ready">
+<main id="home" class="on">
+<img class="portrait-fallback" src="images/portrait.webp" alt="Preeti Kumari"><canvas aria-label="Portrait made of dots"></canvas>
+<nav class="ui"><b id="brand">PREETI KUMARI</b><span><a href="#home">Home</a><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></span></nav>
+<div class="title ui"><h1>PORTFOLIO</h1>
+<p><span id="role">Full Stack Developer</span></p>
+</div>
+<div id="intro" hidden><span id="dot"></span><span id="word"></span><button id="skip-opening" type="button">Skip intro</button>
+</div>
+</main>
+<canvas id="section-particles" aria-hidden="true"></canvas>
+<section id="about" aria-labelledby="about-title">
+<div class="about-heading r">
+<h2 id="about-title">About <i>me.</i></h2>
+<button class="btn" id="cv">View résumé</button>
+</div>
+<div class="about-story">
+<div class="about-lead r">
+<h3>I’m Preeti Kumari, a full-stack developer <i>and an artist.</i></h3>
+<p>I’m a second-year Computer Science and Engineering student at KIIT University in Bhubaneswar.</p>
+</div>
+<div class="about-copy r">
+<p>One of my favourite projects started with a question. What if I could wear the song I’m listening to?</p>
+<p>That’s how <a id="about-clip" href="#projects">CyberClip</a> began. I connected Apple Shortcuts to a Node.js server and designed a circular display for a hair clip. The cover art sits in the centre, with the song title and artist wrapped around it in pink.</p>
+<p>I use JavaScript, React and Node.js to build web apps, and I’m a member of FOSSASIA CodeHeat. For my <a href="#experience">first hackathon win</a>, I worked with my team in FreeCAD to show how stormwater could flow beneath a neighbourhood.</p>
+<p>Whether I’m filming a campus event or designing an interface, I always ask myself, “Where will someone look first?”</p>
+</div>
+</div>
+</section>
+<section id="projects">
+<h2>My <i>projects.</i></h2>
+<p class="hall-tip">Open a door to explore the projects inside.</p>
+<div class="project-hall"><div class="doors"><button class="door" data-t="Web Development" aria-label="Open Web Development projects" aria-haspopup="dialog"><span class="leaf"><svg class="door-pixel" aria-hidden="true" viewBox="0 0 24 24" fill="#ee8cbc" shape-rendering="crispEdges"><path fill="#966684" d="M4 4h17v13H4zM2 19h21v3H2z"/>
+<path fill="#efbbd5" d="M3 3h17v13H3zM9 16h5v3H9zM3 18h18v2H3z"/>
+<path fill="#fff0e9" d="M3 3h16v1H4v11H3zM4 18h16v1H4z"/>
+<path fill="#241627" d="M5 5h13v8H5zM16 14h2v1h-2zM6 19h8v1H6z"/>
+<path d="M7 7h1v1H7zM8 8h1v1H8zM9 9h1v1H9zM8 10h1v1H8zM7 11h1v1H7z"/>
+<path class="cursor-px" fill="#fff0e9" d="M11 11h4v1h-4z"/></svg><b>Web<br>Development</b><u aria-hidden="true"></u></span></button>
+<button class="door" data-t="App Development" aria-label="Open App Development projects" aria-haspopup="dialog"><span class="leaf"><svg class="door-pixel" aria-hidden="true" viewBox="0 0 24 24" fill="#ee8cbc" shape-rendering="crispEdges"><path fill="#975e80" d="M7 3h11v1h1v17h-1v1H7z"/>
+<path fill="#f0bfd4" d="M6 2h11v1h1v17h-1v1H6v-1H5V3h1z"/>
+<path fill="#fff1e9" d="M6 2h10v1H6zM5 3h1v16H5z"/>
+<path fill="#271827" d="M7 4h9v8H7z"/>
+<g class="bars-px"><path d="M8 8h1v3H8zM10 6h1v5h-1zM12 5h1v6h-1zM14 7h1v4h-1z"/></g>
+<path fill="#ffefea" d="M10 13h3v1h1v1h1v3h-1v1h-1v1h-3v-1H9v-1H8v-3h1v-1h1z"/>
+<path fill="#995c7c" d="M10 15h3v3h-3z"/></svg><b>App<br>Development</b><u aria-hidden="true"></u></span></button>
+<button class="door" data-t="UI/UX Design" aria-label="Open UI/UX Design projects" aria-haspopup="dialog"><span class="leaf"><svg class="door-pixel" aria-hidden="true" viewBox="0 0 24 24" fill="#ee8cbc" shape-rendering="crispEdges"><path fill="#9a6686" d="M6 6h11v1h2v2h2v3h1v5h-2v2h-3v2H9v-1H6v-2H4v-2H2v-6h2V8h2z"/>
+<path fill="#f3cadb" d="M7 4h8v1h3v2h2v2h1v6h-2v2h-5v2H8v-1H6v-2H4v-2H2v-4h1V8h2V6h2z"/>
+<path fill="#251625" d="M14 13h3v3h-3z"/>
+<path fill="#f48eab" d="M5 10h3v3H5z"/><path fill="#b884c5" d="M8 6h3v3H8z"/><path fill="#fff5e4" d="M13 6h3v3h-3z"/>
+<g class="brush-px"><path fill="#623556" d="M8 18h2v-2h2v-2h2v-2h2v-2h2V8h2V6h2V4h2v4h-2v2h-2v2h-2v2h-2v2h-2v2h-2v2H8z"/>
+<path fill="#fff0e9" d="M10 16h2v-2h2v-2h2v-2h2V8h2V6h2V4h1v3h-2v2h-2v2h-2v2h-2v2h-2v2h-3z"/>
+<path d="M7 17h4v3H9v1H5v-1h1v-2h1z"/></g></svg><b>UI/UX<br>Design</b><u aria-hidden="true"></u></span></button>
+<button class="door" data-t="Featured Innovation" aria-label="Open Featured Innovation projects" aria-haspopup="dialog"><span class="leaf"><svg class="door-pixel" aria-hidden="true" viewBox="0 0 24 24" fill="#ee8cbc" shape-rendering="crispEdges"><g class="ship-px"><path fill="#9a5b83" d="M6 10h11V7h2v9h-2v2h-2v2h-2v-5H5V9h1z"/>
+<path d="M5 8h2V7h5v3h-2v2H3v-2h2zM13 14h4v3h-2v2h-2z"/>
+<path fill="#f6dbe2" d="M7 12h1v-2h2V8h2V6h2V4h3V3h5v5h-1v3h-2v2h-2v2h-2v1h-3v1h-1v-1h-1v-1H9v-1H8v-1H7z"/>
+<path d="M17 3h5v5h-2V6h-2V5h-1zM6 13h2v2h2v2h1v2H9v-1H7v-2H5v-2h1z"/>
+<path fill="#63375c" d="M14 7h3v1h1v3h-1v1h-3v-1h-1V8h1z"/><path fill="#ffbadb" d="M14 8h2v2h-2z"/>
+<path class="flame-px" fill="#ffe2b8" d="M4 16h1v2h2v2H5v1H3v1H1v-2h1v-2h2z"/></g></svg><b>Featured<br>Innovation</b><u aria-hidden="true"></u></span></button>
+</div></div>
+</section>
+
+<section id="skills">
+<h2>My <i>skills.</i></h2>
+<div class="collection">
+<div class="selectors" hidden aria-label="Skill categories" role="group"><button type="button" aria-controls="album0" aria-pressed="true">Web</button><button type="button" aria-controls="album1" aria-pressed="false">Code</button><button type="button" aria-controls="album2" aria-pressed="false">Data & AI</button><button type="button" aria-controls="album3" aria-pressed="false">Dev tools</button><button type="button" aria-controls="album4" aria-pressed="false">Design</button><button type="button" aria-controls="album5" aria-pressed="false">Hardware</button></div>
+<article id="album0" class="album" style="--tint:#d491b5">
+ <div class="pressing" aria-hidden="true"><div class="disc"><div class="disc-label"><b>WEB</b><i></i><small>PREETI KUMARI</small></div></div></div>
+ <div class="tracks"><h3>Web development</h3><ul><li>JavaScript</li><li>HTML5</li><li>CSS3</li><li>Node.js</li><li>Express.js</li><li>Responsive Web Design</li><li>REST API Integration</li><li>Web Workers</li><li>React</li></ul>
+ <p><strong>Tools &amp; practice</strong>HTML, CSS, JavaScript, Node.js, npm, Express.js, Web Workers, JSON, Apple Shortcuts and GitHub API.</p></div>
+</article>
+<article id="album1" class="album" style="--tint:#c6adda">
+ <div class="pressing" aria-hidden="true"><div class="disc"><div class="disc-label"><b>CODE</b><i></i><small>PREETI KUMARI</small></div></div></div>
+ <div class="tracks"><h3>Programming</h3><ul><li>Java</li><li>C</li><li>Data Structures &amp; Algorithms</li><li>Object-Oriented Programming</li><li>Command-Line Tools</li></ul>
+ <p><strong>Tools &amp; practice</strong>VS Code, GitHub Desktop, Java JDK, Git CLI, Windows Terminal, Bash, PowerShell, Ubuntu and Markdown.</p></div>
+</article>
+<article id="album2" class="album" style="--tint:#e3b3a2">
+ <div class="pressing" aria-hidden="true"><div class="disc"><div class="disc-label"><b>DATA</b><i></i><small>PREETI KUMARI</small></div></div></div>
+ <div class="tracks"><h3>Data & AI</h3><ul><li>SQL</li><li>Databases</li><li>AI API Integration</li><li>JSON &amp; Data Processing</li><li>Python</li></ul>
+ <p><strong>Tools &amp; practice</strong>Python, Gemini API, data processing, MATLAB and Scilab. SQL and Oracle SQL Developer.</p></div>
+</article>
+<article id="album3" class="album" style="--tint:#dba0a5">
+ <div class="pressing" aria-hidden="true"><div class="disc"><div class="disc-label"><b>DEV</b><i></i><small>PREETI KUMARI</small></div></div></div>
+ <div class="tracks"><h3>Testing & deployment</h3><ul><li>Git &amp; GitHub</li><li>Software Testing</li><li>Debugging</li><li>Workflow Automation</li></ul>
+ <p><strong>Tools &amp; practice</strong>Git, GitHub, GitHub Pages, Netlify, Vercel, Playwright, Node.js test runner and GCC.</p></div>
+</article>
+<article id="album4" class="album" style="--tint:#e6b6d8">
+ <div class="pressing" aria-hidden="true"><div class="disc"><div class="disc-label"><b>ART</b><i></i><small>PREETI KUMARI</small></div></div></div>
+ <div class="tracks"><h3>Design & media</h3><ul><li>UI/UX Design</li></ul>
+ <p><strong>Tools &amp; practice</strong>UI/UX design, photography, videography, digital artwork and visual design.</p></div>
+</article>
+<article id="album5" class="album" style="--tint:#b1a6cf">
+ <div class="pressing" aria-hidden="true"><div class="disc"><div class="disc-label"><b>3D</b><i></i><small>PREETI KUMARI</small></div></div></div>
+ <div class="tracks"><h3>Hardware & modelling</h3><ul><li>Verilog HDL</li><li>3D Modelling</li><li>Digital Logic</li></ul>
+ <p><strong>Tools &amp; practice</strong>FreeCAD, Verilog HDL, Vivado, Artix-7, digital logic and 3D modelling.</p></div>
+</article>
+</div>
+</section>
+
+<section id="journey" aria-labelledby="journey-title">
+<h2 id="journey-title">My <i>journey.</i></h2>
+<div class="film">
+<div class="reel">
+<article class="take">
+<div class="still sketch" aria-hidden="true"><canvas width="720" height="600"></canvas></div>
+<div class="story"><small>Class 10 · ICSE</small><h3>From sketches<br> to <i>Java.</i></h3>
+<p>Art was my first way of exploring an idea. In Class 10, I discovered Java and found another way to create. I could write a few lines, run them and see what changed.</p></div>
+</article>
+<article class="take">
+<div class="still memory"><img src="images/wall-of-fame.jpg" alt="The award ceremony at the Dark Route hackathon"></div>
+<div class="story"><small>KIIT · January 2026</small><h3>My first <i>win.</i></h3>
+<p>At KIIT, I put data structures and algorithms to work in C. Then our team built a flood-resilient neighbourhood model and won Dark Route | Upside Down. It was my first hackathon win.</p><a href="#experience">See the team and the award</a></div>
+</article>
+<article class="take">
+<div class="still branches" aria-hidden="true"><canvas width="720" height="600"></canvas></div>
+<div class="story"><small>Today · FOSSASIA CodeHeat</small><h3>Building <i>together.</i></h3>
+<p>I’m part of FOSSASIA CodeHeat. I use Git and GitHub to track changes and share my work, from C programs to full-stack web apps.</p><a href="#projects">Explore my projects</a></div>
+</article>
+</div>
+</div>
+<div class="cuts" hidden role="group" aria-label="Choose a chapter">
+<button type="button">First lines</button><button type="button">First win</button><button type="button">Open source</button>
+</div>
+</section>
+<section class="tech" id="experience">
+<h2>My <i>experience.</i></h2>
+<div class="builds">
+<div class="history">
+<article><small>01 / Hackathon winner</small><h3>Dark Route | Upside Down</h3>
+<p>At KIIT, our team took first place among more than 250 teams. We used FreeCAD to show how roads, homes and underground pipes fit together in a flood-resilient neighbourhood.</p>
+<a href="#projects" id="inspect-flood">Explore the 3D model ↗</a></article>
+<article><small>02 / Runner-up</small><h3>Second place as a team</h3>
+<p>In another hackathon, I worked with my teammates to break the problem into smaller tasks, adjust our approach under time pressure and present our solution together.</p></article>
+<article><small>03 / Independent development</small><h3>From a shortcut to a wearable</h3>
+<p>For CyberClip, I connected Apple Shortcuts to a Node.js server. The software turns the current track into a circular display designed for a hair clip.</p>
+<a href="#projects" id="inspect-clip">Try the display ↗</a></article>
+</div><div class="cert fieldshots"><button aria-label="View photo: At work"><img src="images/teamwork.jpg" alt="At work, Dark Route hackathon"><span>Teamwork in action</span></button><button aria-label="View photo: Award ceremony"><img src="images/wall-of-fame.jpg" alt="Award ceremony, Dark Route hackathon"><span>Award ceremony</span></button></div></div>
+</section>
+<section class="tech" id="campus">
+<h2>College <i>&amp; societies.</i></h2>
+<div class="board" data-switch>
+<div class="routes"><svg viewBox="0 0 360 320" preserveAspectRatio="none" aria-hidden="true">
+<defs><pattern id="pins" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#745465"/></pattern></defs>
+<rect width="360" height="320" fill="url(#pins)"/>
+<g fill="none" stroke="#78536a" stroke-width="2">
+<path d="M22 160H49V40H154"/><path d="M22 160H80L120 120H154"/><path d="M22 160H80L120 200H154"/><path d="M22 160H49V280H154"/></g>
+<circle cx="22" cy="160" r="10" fill="#dfa4c5"/><circle cx="22" cy="160" r="5" fill="#110d11"/></svg><button type="button" data-pick aria-controls="role-0" aria-pressed="true">KIIT</button><button type="button" data-pick aria-controls="role-1" aria-pressed="false">FEDKIIT</button><button type="button" data-pick aria-controls="role-2" aria-pressed="false">KAEWS Rescue</button><button type="button" data-pick aria-controls="role-3" aria-pressed="false">FOSSASIA</button></div><div class="role-copy"><article id="role-0" ><small>01 / Education</small><h3>Computer Science &amp; Engineering</h3><p>I’m a second-year B.Tech student at KIIT University in Bhubaneswar. I work with C and Java for algorithms, SQL for databases and Verilog for digital circuits.</p><footer>B.Tech CSE · Class of 2029</footer></article><article id="role-1" hidden><small>02 / Creative team</small><h3>Behind the camera</h3><p>I work with the creative team at FEDKIIT. As a videographer, I capture campus events, from the people setting up to the moment a team presents its idea.</p><footer>Videography · Event coverage</footer></article><article id="role-2" hidden><small>03 / Volunteer</small><h3>Animal welfare on campus</h3><p>I volunteer with KAEWS Rescue at KIIT. I support student-led animal welfare and rescue activities alongside other volunteers on campus.</p><footer>Animal welfare · Team coordination</footer></article><article id="role-3" hidden><small>04 / Open source</small><h3>CodeHeat member</h3><p>I’m part of FOSSASIA CodeHeat. On GitHub, I use Git to track changes and write README files that explain how to set up and run my projects.</p><footer>Git · GitHub · Documentation</footer></article></div></div></section>
+<section class="tech" id="achievements"><h2>My <i>achievements.</i></h2>
+<div class="archive" data-switch><div class="files"><small>Certificates / 07</small><button type="button" data-pick aria-controls="file-0" aria-pressed="true"><span>01</span>Dark Route · Winner</button><button type="button" data-pick aria-controls="file-1" aria-pressed="false"><span>02</span>IASC · Asteroid search</button><button type="button" data-pick aria-controls="file-2" aria-pressed="false"><span>03</span>Deploy or Redacted</button><button type="button" data-pick aria-controls="file-3" aria-pressed="false"><span>04</span>CyberHunt</button><button type="button" data-pick aria-controls="file-4" aria-pressed="false"><span>05</span>InnoVateX · Final</button><button type="button" data-pick aria-controls="file-5" aria-pressed="false"><span>06</span>InnoVateX · Presentation</button><button type="button" data-pick aria-controls="file-6" aria-pressed="false"><span>07</span>Holocron · Hackathon</button></div><div class="preview"><article class="cert" id="file-0" ><button aria-label="View Dark Route certificate"><img src="images/dark-route.jpg" alt="Certificate, Dark Route hackathon"><span aria-hidden="true">⤢</span></button>
+<h3>Dark Route | Upside Down</h3>
+<p>Multidisciplinary hackathon at KIIT University, 11 January 2026. Our team won, out of more than 250 teams.</p>
+</article><article class="cert" id="file-1" hidden><button aria-label="View certificate: Asteroid search, IASC"><img src="images/asteroid-search.jpg" alt="Certificate: Asteroid search, IASC"><span aria-hidden="true">⤢</span></button>
+<h3>Asteroid search, IASC</h3>
+<p>With team Deuxstem, I analysed Pan-STARRS images to observe near-Earth objects and Main Belt asteroids. 7 August to 3 September 2026.</p>
+</article><article class="cert" id="file-2" hidden><button aria-label="View certificate: Deploy or Redacted"><img src="images/deploy-or-redacted.jpg" alt="Certificate: Deploy or Redacted"><span aria-hidden="true">⤢</span></button>
+<h3>Deploy or Redacted</h3>
+<p>I joined team Voidverse in a challenge on directing AI agents from specification to deployed software. GDG on Campus KIIT × HowToAlgo, 9 August 2026.</p>
+</article><article class="cert" id="file-3" hidden><button aria-label="View certificate: CyberHunt"><img src="images/cyberhunt.png" alt="Certificate of appreciation: CyberHunt"><span aria-hidden="true">⤢</span></button>
+<h3>CyberHunt</h3>
+<p>Certificate of appreciation from CyberPeace Corps, KIIT Chapter, 13 December 2025.</p>
+</article><article class="cert" id="file-4" hidden><button aria-label="View certificate: InnoVateX 2025, final round"><img src="images/innovatex-final.jpg" alt="Certificate: InnoVateX 2025, final round"><span aria-hidden="true">⤢</span></button>
+<h3>InnoVateX 2025, final round</h3>
+<p>Participated in the final round of Omega 5.0 by FEDKIIT, KIIT Bhubaneswar.</p>
+</article><article class="cert" id="file-5" hidden><button aria-label="View certificate: InnoVateX 2025, presentation round"><img src="images/innovatex-submission.jpg" alt="Certificate: InnoVateX 2025, presentation round"><span aria-hidden="true">⤢</span></button>
+<h3>InnoVateX 2025, presentation round</h3>
+<p>Participated in the PPT submission round with team Byte Busters.</p>
+</article><article class="cert" id="file-6" hidden><button aria-label="View Holocron participation certificate"><img src="images/holocron.jpg" alt="Preeti Kumari’s certificate of participation in Holocron, 12 December 2026"><span aria-hidden="true">⤢</span></button>
+<h3>Holocron: The Hackathon</h3>
+<p>I participated in Holocron at KIIT Campus 25 on 12 December 2026. AlgoZenith KIIT organised the hackathon in collaboration with Kodewreck.</p>
+<a href="Holocron-Preeti-Kumari.pdf" target="_blank" rel="noopener">Open original certificate (PDF) ↗</a>
+</article></div></div></section>
+<dialog id="view"><button class="btn" id="back">Close</button><img alt="Certificate">
+</dialog>
+<dialog id="room"><button class="btn" id="shut">Back to the doors</button>
+<h2 id="rt"></h2>
+<div id="project-book" class="project-book" aria-live="polite"></div>
+</dialog>
+<section class="tech" id="contact">
+<h2>Let’s <i>connect.</i></h2>
+<div class="terminal">
+<div class="bar"><span aria-hidden="true">● ● ●</span> preeti@kiit ~/contact</div>
+<div class="prompt"><small>$ whoami</small>
+<h3>Preeti Kumari <span aria-hidden="true">▌</span></h3>
+<p>I’m open to software engineering internships, full-stack projects and hackathon teams. Tell me what you’re building and where I could help.</p>
+<div class="send"><a href="mailto:preetisinghges@gmail.com">preetisinghges@gmail.com</a><button type="button" id="copy-mail" aria-live="polite">Copy email</button></div>
+</div></div>
+<div class="channels"><a class="channel" href="https://www.linkedin.com/in/preeti-kumari-4b8975388/" target="_blank" rel="noopener noreferrer"><small>LinkedIn</small><strong>Preeti Kumari</strong></a>
+<a class="channel" href="https://github.com/itspritiii" target="_blank" rel="noopener noreferrer"><small>GitHub</small><strong>@itspritiii</strong></a>
+<a class="channel" href="https://leetcode.com/u/itspritii/" target="_blank" rel="noopener noreferrer"><small>LeetCode</small><strong>@itspritii</strong></a>
+<a class="channel" href="https://www.instagram.com/pritii.i__/" target="_blank" rel="noopener noreferrer"><small>Instagram</small><strong>@pritii.i__</strong></a>
+</div>
+</section>
+<script src="community.js" defer></script>
+<script src="intro.js"></script>
+<script src="models.js"></script>
+<script src="script.js"></script>
+<script src="section-particles.js"></script>
+</body></html>
