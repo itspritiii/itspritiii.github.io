@@ -1,1 +1,1 @@
-Open the extracted Preeti-Portfolio folder in VS Code. Right-click index.html and select Open with Live Server, or open index.html directly in a browser. No npm installation or build is required. Keep all files and the images directory together. The original certificate and event photos and resume PDF are included. Online fonts and the GEKO project screenshot require internet access.
+
